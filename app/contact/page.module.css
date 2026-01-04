@@ -1,0 +1,29 @@
+.main {
+    padding-top: 100px;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: var(--spacing-4xl) 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.header h1 {
+    margin-bottom: var(--spacing-md);
+}
+
+.header p {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+}
+
+.formSection {
+    padding: var(--spacing-2xl) 0 var(--spacing-4xl);
+}
+
+.formWrapper {
+    max-width: 600px;
+    margin: 0 auto;
+}

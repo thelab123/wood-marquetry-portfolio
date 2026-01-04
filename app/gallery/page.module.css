@@ -1,0 +1,130 @@
+.main {
+    padding-top: 100px;
+    min-height: 100vh;
+    background: var(--color-bg);
+}
+
+.header {
+    text-align: center;
+    padding: var(--spacing-4xl) var(--spacing-xl);
+    max-width: 700px;
+    margin: 0 auto var(--spacing-4xl);
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.header h1 {
+    margin-bottom: var(--spacing-md);
+    font-weight: 300;
+}
+
+.header p {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+}
+
+.gallery {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-xl) var(--spacing-4xl);
+}
+
+/* 2-Column Layout: Image | Description */
+.projectRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-3xl);
+    align-items: center;
+    margin-bottom: var(--spacing-4xl);
+    padding-bottom: var(--spacing-4xl);
+    border-bottom: 1px solid var(--color-border);
+    opacity: 0;
+    animation: fadeInUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.projectRow:last-child {
+    border-bottom: none;
+}
+
+.imageContainer {
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 4px;
+    position: relative;
+}
+
+.projectImage {
+    width: 100% !important;
+    height: auto !important;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.imageContainer:hover .projectImage {
+    transform: scale(1.03);
+}
+
+.projectInfo {
+    padding: var(--spacing-lg);
+}
+
+.projectTitle {
+    font-size: var(--font-size-4xl);
+    font-weight: 300;
+    margin-bottom: var(--spacing-lg);
+    letter-spacing: -0.01em;
+}
+
+.projectDescription {
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .projectRow {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+    }
+
+    .projectTitle {
+        font-size: var(--font-size-3xl);
+    }
+
+    .projectDescription {
+        font-size: var(--font-size-base);
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: var(--spacing-3xl) var(--spacing-lg);
+    }
+
+    .gallery {
+        padding: 0 var(--spacing-lg) var(--spacing-3xl);
+    }
+
+    .projectRow {
+        margin-bottom: var(--spacing-3xl);
+        padding-bottom: var(--spacing-3xl);
+    }
+
+    .projectInfo {
+        padding: var(--spacing-md) 0;
+    }
+}

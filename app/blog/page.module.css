@@ -1,0 +1,31 @@
+.main {
+    padding-top: 100px;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    padding: var(--spacing-4xl) 0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.header h1 {
+    margin-bottom: var(--spacing-md);
+}
+
+.header p {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+}
+
+.content {
+    padding: var(--spacing-4xl) 0;
+}
+
+.comingSoon {
+    text-align: center;
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+}
