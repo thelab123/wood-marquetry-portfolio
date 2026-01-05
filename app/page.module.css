@@ -25,6 +25,20 @@
     margin-bottom: var(--spacing-2xl);
 }
 
+.copyright {
+    position: fixed;
+    bottom: var(--spacing-md);
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-family: var(--font-outfit), sans-serif;
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+    opacity: 0.6;
+    z-index: 10;
+    pointer-events: none;
+}
+
 .cta {
     display: inline-block;
     padding: var(--spacing-md) var(--spacing-2xl);

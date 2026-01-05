@@ -1,6 +1,6 @@
 import Navigation from '@/components/Navigation/Navigation';
 import ContactForm from '@/components/ContactForm/ContactForm';
-import Footer from '@/components/Footer/Footer';
+
 import styles from './page.module.css';
 
 export default function ContactPage() {
@@ -21,9 +21,25 @@ export default function ContactPage() {
                         </div>
                     </div>
                 </section>
-            </main>
 
-            <Footer />
+
+            </main >
+
+            <div style={{
+                position: 'fixed',
+                bottom: '1rem',
+                left: 0,
+                width: '100%',
+                textAlign: 'center',
+                fontFamily: 'var(--font-outfit), sans-serif',
+                fontSize: 'var(--font-size-xs)',
+                color: 'var(--color-text-secondary)',
+                opacity: 0.6,
+                zIndex: 10,
+                pointerEvents: 'none'
+            }}>
+                © 2026 Fine Persian Woodworking. Designed by Ali Nazem.
+            </div>
         </>
     );
 }

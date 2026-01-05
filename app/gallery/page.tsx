@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Navigation from '@/components/Navigation/Navigation';
-import Footer from '@/components/Footer/Footer';
+
 import ImageLightbox from '@/components/ImageLightbox/ImageLightbox';
 import Image from 'next/image';
 import styles from './page.module.css';
@@ -113,15 +113,31 @@ export default function GalleryPage() {
                 </section>
             </main>
 
-            <Footer />
+            <div style={{
+                position: 'fixed',
+                bottom: '1rem',
+                left: 0,
+                width: '100%',
+                textAlign: 'center',
+                fontFamily: 'var(--font-outfit), sans-serif',
+                fontSize: 'var(--font-size-xs)',
+                color: 'var(--color-text-secondary)',
+                opacity: 0.6,
+                zIndex: 10,
+                pointerEvents: 'none'
+            }}>
+                © 2026 Fine Persian Woodworking. Designed by Ali Nazem.
+            </div>
 
-            {lightboxImage && (
-                <ImageLightbox
-                    src={lightboxImage.src}
-                    alt={lightboxImage.alt}
-                    onClose={() => setLightboxImage(null)}
-                />
-            )}
+            {
+                lightboxImage && (
+                    <ImageLightbox
+                        src={lightboxImage.src}
+                        alt={lightboxImage.alt}
+                        onClose={() => setLightboxImage(null)}
+                    />
+                )
+            }
         </>
     );
 }

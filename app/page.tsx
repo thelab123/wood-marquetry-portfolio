@@ -1,7 +1,5 @@
 import WavyHero from '@/components/WavyHero/WavyHero';
 import Navigation from '@/components/Navigation/Navigation';
-import Footer from '@/components/Footer/Footer';
-import Link from 'next/link';
 import styles from './page.module.css';
 
 export default function Home() {
@@ -10,24 +8,15 @@ export default function Home() {
             <Navigation />
 
             <WavyHero
-                title="Wood Marquetry Art"
+                title="Fine Persian Woodworking"
                 subtitle="Where natural wood meets artistic vision"
             />
 
-            <section className={styles.about}>
-                <div className={styles.aboutContent}>
-                    <h2>Crafted by Hand</h2>
-                    <p>
-                        Each piece is a meditation on patience, precision, and the inherent beauty of wood.
-                        Through the ancient art of marquetry, natural veneers become windows into imagination.
-                    </p>
-                    <Link href="/gallery" className={styles.cta}>
-                        View Gallery
-                    </Link>
-                </div>
-            </section>
+            {/* Main content simplified to just the Hero for now */}
 
-            <Footer />
+            <div className={styles.copyright}>
+                &copy; 2026 Fine Persian Woodworking. Designed by Ali Nazem.
+            </div>
         </>
     );
 }

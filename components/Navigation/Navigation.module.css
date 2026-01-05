@@ -4,18 +4,19 @@
     left: 0;
     right: 0;
     z-index: var(--z-sticky);
-    background: rgba(0, 0, 0, 0.95);
+    background: transparent;
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--color-border);
 }
 
 .container {
-    max-width: var(--max-width);
-    margin: 0 auto;
-    padding: var(--spacing-lg) var(--spacing-xl);
+    width: 100%;
+    margin: 0;
+    padding: var(--spacing-md);
+    /* Reduced padding to push it closer to corner */
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: flex-start;
+    /* Align left */
+    align-items: flex-start;
 }
 
 .logo {
@@ -72,18 +73,22 @@
 .menu {
     position: fixed;
     top: 0;
-    right: -100%;
+    left: -100%;
+    /* Start off-screen left */
     width: 300px;
     height: 100vh;
-    background: var(--color-bg);
-    transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    background: transparent;
+    /* Changed to transparent */
+    transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     z-index: 900;
     padding-top: 100px;
-    border-left: 1px solid var(--color-border);
+    border: none;
+    /* Removed border */
 }
 
 .menuOpen {
-    right: 0;
+    left: 0;
+    /* Slide to visible */
 }
 
 .navLinks {
@@ -102,7 +107,8 @@
     font-size: var(--font-size-xl);
     color: var(--color-text-secondary);
     transition: all var(--transition-base);
-    border-bottom: 1px solid var(--color-border);
+    border-bottom: none;
+    /* Removed horizontal lines */
 }
 
 .navLinks li a:hover,

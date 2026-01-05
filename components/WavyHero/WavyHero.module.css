@@ -18,7 +18,7 @@
     object-fit: cover;
     opacity: 0.15;
     z-index: 0;
-    transform: rotate(90deg) scale(1.5);
+    transform: scaleX(-1);
     filter: blur(2px);
 }
 
@@ -57,6 +57,73 @@
     text-shadow: 0 1px 10px rgba(0, 0, 0, 0.8);
 }
 
+.logoContainer {
+    margin-top: var(--spacing-2xl);
+    display: flex;
+    justify-content: center;
+    opacity: 1;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    filter: drop-shadow(0 4px 20px rgba(0, 0, 0, 0.8));
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.ctaContainer {
+    margin-top: var(--spacing-xl);
+    display: flex;
+    justify-content: center;
+    z-index: 10;
+    position: relative;
+}
+
+.neumorphicBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 40px;
+    font-family: var(--font-italiana), serif;
+    /* Changed to Italiana */
+    font-size: var(--font-size-xl);
+    /* Adjusted size for Italiana */
+    color: var(--color-text-primary);
+    background: rgba(255, 255, 255, 0.1);
+    /* Whiter/Lighter transparent background */
+    border-radius: 50px;
+    /* Pill shape */
+    box-shadow: 5px 5px 10px #000000,
+        -5px -5px 10px #1a1a1a;
+    transition: all 0.3s ease;
+    /* Removed text-transform: uppercase */
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transform: translateX(-12px);
+    /* Shift left to align 'll' with center drip */
+}
+
+.neumorphicBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 8px 8px 15px #000000,
+        -8px -8px 15px #222222;
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.4);
+    /* Slightly darker on hover */
+}
+
+.neumorphicBtn:active {
+    transform: translateY(0);
+    box-shadow: inset 5px 5px 10px #000000,
+        inset -5px -5px 10px #1a1a1a;
+}
+
 @media (max-width: 768px) {
     .title {
         font-size: var(--font-size-4xl);
@@ -67,7 +134,16 @@
     }
 
     .smokeVideo {
-        transform: rotate(90deg) scale(2);
+        transform: scaleX(-1);
+    }
+
+    .logoContainer {
+        margin-top: var(--spacing-xl);
+    }
+
+    .logo {
+        width: 180px !important;
+        height: 180px !important;
     }
 }
 

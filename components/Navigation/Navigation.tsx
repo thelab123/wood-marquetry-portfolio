@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import styles from './Navigation.module.css';
 
@@ -22,16 +21,6 @@ export default function Navigation() {
     return (
         <nav className={styles.nav}>
             <div className={styles.container}>
-                <Link href="/" className={styles.logo}>
-                    <Image
-                        src="/images/logo.png"
-                        alt="Logo"
-                        width={50}
-                        height={50}
-                        priority
-                    />
-                </Link>
-
                 <button
                     className={styles.hamburger}
                     onClick={() => setIsOpen(!isOpen)}

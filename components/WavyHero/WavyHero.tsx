@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 import styles from './WavyHero.module.css';
 
 interface WavyHeroProps {
@@ -44,7 +45,7 @@ export default function WavyHero({ title, subtitle }: WavyHeroProps) {
         const animate = () => {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-            time += 0.015; // Faster animation
+            time += 0.011; // Slower, more elegant animation (27% slower)
 
             // Draw VERY PRONOUNCED waves like Antigravity
             for (let i = 0; i < waveCount; i++) {
@@ -110,6 +111,22 @@ export default function WavyHero({ title, subtitle }: WavyHeroProps) {
             <div className={styles.content}>
                 <h1 className={styles.title}>{title}</h1>
                 {subtitle && <p className={styles.subtitle}>{subtitle}</p>}
+                <div className={styles.logoContainer}>
+                    <Image
+                        src="/images/logo.png"
+                        alt="Fine Persian Woodworking Logo"
+                        width={250}
+                        height={250}
+                        priority
+                        className={styles.logo}
+                    />
+                </div>
+
+                <div className={styles.ctaContainer}>
+                    <a href="/gallery" className={styles.neumorphicBtn}>
+                        Galleria
+                    </a>
+                </div>
             </div>
         </section>
     );
